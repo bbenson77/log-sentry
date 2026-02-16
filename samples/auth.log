@@ -1,0 +1,13 @@
+Feb 14 10:01:01 server sshd[111]: Failed password for invalid user admin from 185.10.10.10 port 2222 ssh2
+Feb 14 10:01:05 server sshd[111]: Failed password for invalid user admin from 185.10.10.10 port 2222 ssh2
+Feb 14 10:01:08 server sshd[111]: Failed password for invalid user admin from 185.10.10.10 port 2222 ssh2
+Feb 14 10:01:12 server sshd[111]: Failed password for invalid user admin from 185.10.10.10 port 2222 ssh2
+Feb 14 10:01:15 server sshd[111]: Failed password for invalid user admin from 185.10.10.10 port 2222 ssh2
+Feb 14 10:01:19 server sshd[111]: Failed password for invalid user admin from 91.20.30.40 port 3333 ssh2
+Feb 14 10:01:22 server sshd[111]: Accepted password for benjamin from 88.77.66.55 port 4444 ssh2
+Feb 14 10:02:01 server sshd[222]: Failed password for invalid user root from 203.0.113.50 port 5555 ssh2
+Feb 14 10:02:04 server sshd[222]: Failed password for invalid user admin from 203.0.113.50 port 5555 ssh2
+Feb 14 10:02:06 server sshd[222]: Failed password for invalid user test from 203.0.113.50 port 5555 ssh2
+Feb 14 10:02:09 server sshd[222]: Failed password for invalid user oracle from 203.0.113.50 port 5555 ssh2
+Feb 14 10:02:12 server sshd[222]: Failed password for invalid user ubuntu from 203.0.113.50 port 5555 ssh2
+Feb 14 10:02:15 server sshd[222]: Failed password for invalid user guest from 203.0.113.50 port 5555 ssh2

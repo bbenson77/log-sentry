@@ -1,0 +1,24 @@
+log_path: samples/auth.log
+
+thresholds:
+  brute_force_count: 6
+  brute_force_window_seconds: 60
+  password_spray_unique_users: 5
+
+output:
+  json_report_path: reports/report.json
+  html_report_path: reports/report.html
+
+scoring:
+  weights:
+    brute_force_burst: 60
+    password_spray: 40
+    brute_force_threshold: 20
+    high_failed_volume: 20
+  thresholds:
+    high_failed_volume_count: 10
+    severity_high: 80
+    severity_medium: 40
+
+# optional (if you want timestamps like 2026 exactly)
+# year: 2026
