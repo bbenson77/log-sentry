@@ -15,7 +15,6 @@ venv/
 .DS_Store
 Thumbs.db
 
-# Generated reports
-reports/*.json
-reports/*.html
-reports/*.txt
+
+# Generated reports (ignore everything in reports/)
+reports/
