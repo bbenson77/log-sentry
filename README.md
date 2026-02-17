@@ -137,6 +137,24 @@ It demonstrates blue-team detection engineering fundamentals and SOC-style analy
 
 ---
 
+## 📸 Final Product Screenshots
+
+### Terminal Detection Output
+![Terminal Detection](docs/screenshots/final/terminal_detection_v9.png)
+
+### HTML Investigation Report
+![HTML Report](docs/screenshots/final/html_report_summary.png)
+
+### Attack Timeline View
+![Timeline](docs/screenshots/final/html_attack_timeline.png)
+
+### CLI Custom Output Example
+![CLI Example](docs/screenshots/final/cli_no_html_example.png)
+
+### Configurable Detection Thresholds
+![Config](docs/screenshots/final/config_thresholds.png)
+
+
 ## 👤 Author
 
 Benjamin Benson  

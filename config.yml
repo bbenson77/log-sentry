@@ -20,5 +20,4 @@ scoring:
     severity_high: 80
     severity_medium: 40
 
-# optional (if you want timestamps like 2026 exactly)
 # year: 2026
